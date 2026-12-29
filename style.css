@@ -1,0 +1,96 @@
+header {
+    border: none;
+    background-color: rgb(45, 7, 105);
+    text-align: center;
+    margin-bottom: -20px;
+    margin-top: -30px;
+    margin-left: -20px;
+    margin-right: -20px;
+}
+header h1 {
+    color: aliceblue;
+    font-size: 40px;
+    margin-top: 20px;
+    /* margin-bottom:30px ; */
+}
+header p {
+    color: aliceblue;
+    font-size: 20px;
+    padding-top: -100px;
+    padding-bottom: 3px;
+
+}
+footer {
+    border: 1px solid none;
+    background-color: rgb(45, 7, 105);
+    text-align: center;
+    margin-bottom: -18px;
+    /* margin-top: -30px; */
+    margin-left: -20px;
+    margin-right: -20px;
+    padding: 10px;
+}
+footer p {
+    color: aliceblue;
+    font-size: 40px;
+}
+
+nav {
+    border: 1px solid none;
+    background-color: rgb(89, 118, 196);
+    text-align: center;
+    padding-top: 10px;
+    margin-left: -20px;
+    margin-right: -20px;
+}
+
+nav a {
+    font-size: 20px;
+    padding: 100px;
+    color: beige;
+    text-decoration: none;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    object-fit: cover;
+    padding-top: 20px;
+}
+
+.aline {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 90px;
+}
+
+.container {
+    border: 1px solid none;
+    background-color: rgb(248, 248, 248);
+    padding: 10px 70px 30px 70px;
+    margin: 30px 80px 30px 80px;
+    border-radius: 50px;
+    box-shadow: 5px 5px 20px rgb(100, 100, 100);
+
+}
+
+.container p {
+    font-size: 22px;
+    color: rgb(4, 74, 139);
+}
+
+.container li {
+    padding: 6px;
+    font-size: 20px;
+    color: rgb(4, 74, 139);
+}
+
+.H {
+    color: rgb(35, 3, 87);
+    font-size: 35px;
+}
+
+body {
+    background-color: rgb(212, 225, 243);
+}
