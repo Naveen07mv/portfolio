@@ -1,0 +1,159 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#eaf2ff;
+    padding:25px;
+}
+
+h1{
+    text-align:center;
+    background:#2563eb;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:25px;
+}
+
+h2{
+    text-align:center;
+    background:#3b82f6;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+.main-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.persnol-container,
+.college-container{
+    background:white;
+    padding:20px;
+    border:1px solid #bfdbfe;
+    border-radius:10px;
+    margin-bottom: 30px;
+}
+
+.group1,
+.group2{
+    display:grid;
+    grid-template-columns:140px 1fr;
+    align-items:center;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.group1 label,
+.group2 label,
+.group1ratio label,
+.group2radio label,
+.group1add label{
+    font-weight:bold;
+    color:#1e3a8a;
+}
+.group1ratio label{
+    margin-right: 90px;
+}
+.group1ratio input{
+    margin: 10px;
+}
+
+.group1 input,
+.group2 input,
+.group1 select,
+.group2 select{
+    width:100%;
+    padding:10px;
+    border:1px solid #94a3b8;
+    border-radius:5px;
+}
+
+.group1 input:focus,
+.group2 input:focus,
+select:focus,
+textarea:focus{
+    outline:2px solid #60a5fa;
+    border-color:#2563eb;
+}
+
+.group1ratio,
+.group2radio{
+    margin:15px 0;
+}
+
+.group2radio input{
+    margin-left:150px;
+}
+
+.group1add{
+    margin:15px 0;
+}
+
+.group1add label{
+    display:block;
+    margin-bottom:10px;
+}
+
+.group1add textarea{
+    width:100%;
+    height:80px;
+    padding:10px;
+    border:1px solid #94a3b8;
+    border-radius:5px;
+}
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.skills-container div{
+    background:white;
+    border:1px solid #bfdbfe;
+    padding:20px;
+    border-radius:10px;
+}
+
+.skills-container label{
+    font-weight:bold;
+    color:#1e3a8a;
+}
+
+.skills-container input{
+    accent-color:#2563eb;
+    margin:8px;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    margin:20px 10px 0 0;
+    border-radius:5px;
+    font-size:15px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1e40af;
+}
+
+button[type="reset"]{
+    background:#64748b;
+}
+button[type="reset"]:hover{
+    background:#334155;
+}
+.group2radio{}

@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>HTML Form</title>
+    <link rel="stylesheet" href="Registration Form.css">
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+
+    <form>
+        <div class="main-container">
+            <h2>Personal Details 👤</h2>
+            <h2>College Details 🎓</h2>
+
+            <div class="persnol-container">
+
+                <div class="group1">
+                    <label>Name:</label>
+                    <input type="text" placeholder="Enter your name" required minlength="3">
+                </div>
+
+                <div class="group1">
+                    <label>Email:</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="group1">
+                    <label>Mobile no:</label>
+                    <input type="tel" placeholder="Enter your number" required pattern="[0-9]{10}" maxlength="10" title="Enter exactly 10 digits">
+                </div>
+
+                <div class="group1">
+                    <label>Age:</label>
+                    <input type="number" placeholder="Enter your age" required min="17" max="60">
+                </div>
+
+                <div class="group1">
+                    <label>Date of Birth:</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="group1ratio">
+                    <label>Gender:</label>
+                    <input type="radio" name="gender" required> Male
+                    <input type="radio" name="gender"> Female
+                    <input type="radio" name="gender"> Others
+                </div>
+
+                <div class="group1add">
+                    <label>Address:</label>
+                    <textarea required minlength="10" placeholder="Enter your address"></textarea>
+                </div>
+
+                <div class="group1">
+                    <label>State:</label>
+                    <select required>
+                        <option value="">Select State</option>
+                        <option>Tamil Nadu</option>
+                        <option>Kerala</option>
+                        <option>Karnataka</option>
+                        <option>Andhra Pradesh</option>
+                        <option>Telangana</option>
+                        <option>Maharashtra</option>
+                        <option>Delhi</option>
+                        <option>Goa</option>
+                        <option>Gujarat</option>
+                        <option>Rajasthan</option>
+                        <option>Punjab</option>
+                        <option>Haryana</option>
+                        <option>Uttar Pradesh</option>
+                        <option>Madhya Pradesh</option>
+                        <option>West Bengal</option>
+                        <option>Bihar</option>
+                        <option>Odisha</option>
+                        <option>Assam</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="college-container">
+
+                <div class="group2">
+                    <label>Register Number:</label>
+                    <input type="text" placeholder="Enter Register Number" required>
+                </div>
+
+                <div class="group2">
+                    <label>College Name:</label>
+                    <input type="text" placeholder="Enter college name" required minlength="3">
+                </div>
+
+                <div class="group2">
+                    <label>Department:</label>
+                    <select required>
+                        <option value="">Select Department</option>
+                        <option>Information Technology (IT)</option>
+                        <option>Computer Science and Engineering (CSE)</option>
+                        <option>Artificial Intelligence and Data Science (AI&DS)</option>
+                        <option>Artificial Intelligence and Machine Learning (AI&ML)</option>
+                        <option>Electronics and Communication Engineering (ECE)</option>
+                        <option>Electrical and Electronics Engineering (EEE)</option>
+                    </select>
+                </div>
+
+                <div class="group2radio">
+                    <label>Year of Study</label><br>
+                    <input type="radio" name="year" required> 1st Year<br>
+                    <input type="radio" name="year"> 2nd Year<br>
+                    <input type="radio" name="year"> 3rd Year<br>
+                    <input type="radio" name="year"> 4th Year
+                </div>
+
+            </div>
+        </div>
+
+        <h2>Skills 💻</h2>
+
+        <div class="skills-container">
+
+            <div>
+                <label>1. Programming Languages</label><br><br>
+                <input type="checkbox"> Java <br>
+                <input type="checkbox"> Python <br>
+                <input type="checkbox"> JavaScript <br>
+                <input type="checkbox"> C <br>
+                <input type="checkbox"> C++ <br><br>
+            </div>
+
+            <div>
+                <label>2. Web Development</label><br><br>
+                <input type="checkbox"> HTML <br>
+                <input type="checkbox"> CSS <br>
+                <input type="checkbox"> JavaScript <br>
+                <input type="checkbox"> React.js <br>
+                <input type="checkbox"> Node.js <br>
+                <input type="checkbox"> Express.js <br>
+                <input type="checkbox"> Bootstrap <br><br>
+            </div>
+
+            <div>
+                <label>3. Database Skills</label><br><br>
+                <input type="checkbox"> SQL <br>
+                <input type="checkbox"> MySQL <br>
+                <input type="checkbox"> MongoDB <br>
+                <input type="checkbox"> PostgreSQL <br><br>
+            </div>
+
+            <div>
+                <label>4. Other Technical Skills</label><br><br>
+                <input type="checkbox"> Data Structures <br>
+                <input type="checkbox"> Git & GitHub <br>
+                <input type="checkbox"> REST API <br>
+                <input type="checkbox"> AWS <br>
+                <input type="checkbox"> Linux <br>
+                <input type="checkbox"> Docker <br>
+                <input type="checkbox"> Networking <br><br>
+            </div>
+
+        </div>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+
+    </form>
+
+</body>
+</html>
